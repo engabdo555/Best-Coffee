@@ -96,7 +96,7 @@ const Footer = () => {
             </a>
           </div>
           <p className="text-sm mt-4 md:mt-0">
-            &copy; 2024 AbdulRahman Alaa. All Rights Reserved.
+            &copy; 2026 Abdelrahman Marzouk. All Rights Reserved.
           </p>
         </div>
       </div>
